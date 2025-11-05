@@ -1,0 +1,29 @@
+{
+  "name": "wb-tariffs-service",
+  "version": "1.0.0",
+  "description": "Service for WB tariffs synchronization with Google Sheets",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "migrate": "knex migrate:latest",
+    "migrate:make": "knex migrate:make",
+    "docker:dev": "docker-compose up --build"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cron": "^3.1.6",
+    "dotenv": "^16.3.1",
+    "googleapis": "^126.0.1",
+    "knex": "^2.5.1",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "@types/cron": "^2.4.0",
+    "@types/node": "^20.5.0",
+    "@types/pg": "^8.10.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.1.6"
+  }
+}
