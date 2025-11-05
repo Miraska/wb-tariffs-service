@@ -20,3 +20,19 @@
 2. Создайте файл `.env` на основе `.env.example`:
    ```bash
    cp .env.example .env
+   ```
+Заполните .env файл своими данными:
+
+WB_API_TOKEN - ваш токен WB API
+
+GOOGLE_SERVICE_ACCOUNT_EMAIL - email сервисного аккаунта Google
+
+GOOGLE_PRIVATE_KEY - приватный ключ сервисного аккаунта
+
+GOOGLE_SHEET_IDS - ID ваших Google таблиц через запятую
+
+Запустите сервис:
+   ```bash
+   docker-compose up --build
+   ```
+После запуска сервис начнет автоматически собирать тарифы и обновлять таблицы.
